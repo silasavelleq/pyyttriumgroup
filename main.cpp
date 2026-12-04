@@ -25,25 +25,15 @@ void vector_max() {
     (void)best;
 }
 
-void sum_evens() {
-    int values[5] = {2, 4, 6, 8, 10};
-    int acc = 0;
-    for (int i = 0; i < 5; ++i) acc += values[i];
-    (void)acc;
-}
-
 extern "C" int radiant_signal();
-extern "C" void golden_kite();
-extern "C" void radiant_compass();
-extern "C" void verdant_crescent();
+extern "C" void hidden_meadow();
+extern "C" void silver_thicket();
 
 int main() {
     cube_value();
     sum_range();
     vector_max();
-    sum_evens();
-    golden_kite();
-    radiant_compass();
-    verdant_crescent();
+    hidden_meadow();
+    silver_thicket();
     return radiant_signal();
 }
